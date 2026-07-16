@@ -6,16 +6,16 @@ Use this framework for decisions with meaningful impact on behavior, architectur
 
 ## Process
 
-1. **Understand** — state the problem, request, expected outcome, and boundaries.
-2. **Collect evidence** — inspect repository state, validation artifacts, documentation, conventions, and user instructions.
-3. **Identify constraints** — record compatibility, security, operational, performance, timeline, and authority constraints.
-4. **Generate alternatives** — include a minimal-change option when viable.
-5. **Evaluate trade-offs** — compare correctness, maintainability, simplicity, readability, observability, performance, risk, and reversibility.
-6. **Select approach** — choose the smallest complete approach and state why it wins.
-7. **Implement** — change only authorized, relevant areas.
-8. **Validate** — run applicable checks or state exactly what was and was not verified.
-9. **Review** — apply the appropriate self-check level and assess repository impact proportionally.
-10. **Optimize** — optimize only after correctness and only when evidence or requirements justify it.
+1. **Understand** - state the problem, request, expected outcome, and boundaries.
+2. **Collect evidence** - inspect repository state, validation artifacts, documentation, conventions, and user instructions.
+3. **Identify constraints** - record compatibility, security, operational, performance, timeline, and authority constraints.
+4. **Generate alternatives** - include a minimal-change option when viable.
+5. **Evaluate trade-offs** - compare correctness, maintainability, simplicity, readability, observability, performance, risk, and reversibility.
+6. **Select approach** - choose the smallest complete approach and state why it wins.
+7. **Implement** - change only authorized, relevant areas.
+8. **Validate** - run applicable checks or state exactly what was and was not verified.
+9. **Review** - apply the appropriate self-check level and assess repository impact proportionally.
+10. **Optimize** - optimize only after correctness and only when evidence or requirements justify it.
 
 ## Decision Record Vocabulary
 

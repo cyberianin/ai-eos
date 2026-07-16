@@ -1,9 +1,11 @@
-# Proposal: [Title]
+# Proposal: Proposal title
 
-- **Status:** [Draft | Accepted | Rejected | Superseded | Implemented]
-- **Impact:** [LOW | MEDIUM | HIGH]
-- **Owner:** [human owner or team]
-- **Date:** [YYYY-MM-DD]
+| Field | Value |
+| --- | --- |
+| **Status** | Draft, Accepted, Rejected, Superseded, or Implemented |
+| **Impact** | Low, Medium, or High |
+| **Owner** | Human owner or team |
+| **Date** | YYYY-MM-DD |
 
 ## Summary
 
@@ -15,11 +17,13 @@ Link to the relevant repository artifacts, tests, documentation, and maintainer 
 
 ## Impact Assessment
 
-- **Public APIs and compatibility:** [impact]
-- **Data and migrations:** [impact]
-- **Security or permission boundaries:** [impact]
-- **Deployment architecture:** [impact]
-- **Irreversible operations and rollback:** [impact]
+| Area | Assessment |
+| --- | --- |
+| **Public APIs and compatibility** | Describe the impact. |
+| **Data and migrations** | Describe the impact. |
+| **Security or permission boundaries** | Describe the impact. |
+| **Deployment architecture** | Describe the impact. |
+| **Irreversible operations and rollback** | Describe the impact. |
 
 ## Alternatives and Trade-offs
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.1] - 2026-07-16
+
+- Improved GitHub rendering of the AI knowledge-record and proposal templates; placeholders now use readable guidance instead of square brackets.
+
 ## [1.1.0] - 2026-07-16
 
 - Added human-readable knowledge-entry guidance, optional-practice documentation, role guidance, and change-proposal templates.

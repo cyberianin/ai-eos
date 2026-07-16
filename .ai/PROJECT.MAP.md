@@ -4,7 +4,7 @@ A derived, human-readable repository knowledge index. It supports navigation and
 
 ## Map Metadata
 
-- Map Version: 1.1.0
+- Map Version: 1.1.1
 - Knowledge Revision: 0
 - Knowledge State: Uncertain
 - Confidence: Unknown
