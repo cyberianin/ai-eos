@@ -1,0 +1,12 @@
+# Changelog
+
+## [1.1.0] - 2026-07-16
+
+- Added human-readable knowledge-entry guidance, optional-practice documentation, role guidance, and change-proposal templates.
+- Added non-runnable minimal-project and large-project usage examples.
+- Preserved v1.0 core meanings and backward compatibility.
+
+## [1.0.0] - 2026-07-15
+
+- First stable AI-EOS governance package.
+- Portable .ai core, documentation, language extension template, roadmap, evidence model, map lifecycle, discovery, and SemVer.
