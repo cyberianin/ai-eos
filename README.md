@@ -1,6 +1,6 @@
 # AI-EOS
 
-**Version 1.1.1**
+**Version 1.2.0**
 
 AI-EOS (AI Engineering Operating System) is a portable AI Engineering Standard for collaboration between humans, AI assistants, and repositories. It is a governance and collaboration framework, not a runtime operating system.
 

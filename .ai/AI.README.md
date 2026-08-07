@@ -1,7 +1,7 @@
 # AI-EOS Governance
 
 **Status:** Stable  
-**Version:** 1.1.1
+**Version:** 1.2.0
 **Specification maturity:** Backward-compatible minor release
 
 AI-EOS is a governance and collaboration framework, not a runtime operating system. Project-specific architecture, technologies, business logic, and constraints belong in project extensions.
@@ -45,7 +45,7 @@ Explicit user instruction overrides project extensions; project extensions overr
 
 ## Specification Freeze and Versioning
 
-AI-EOS v1.0.0 defines the stable core interface: `.ai/` structure, core filenames, document responsibilities, extension naming, precedence, evidence model, map lifecycle, and normative vocabulary. Version 1.1.1 adds backward-compatible Markdown formats, optional-practice documents, and GitHub-friendly templates without changing those meanings.
+AI-EOS v1.0.0 defines the stable core interface: `.ai/` structure, core filenames, document responsibilities, extension naming, precedence, evidence model, map lifecycle, and normative vocabulary. Version 1.2.0 adds backward-compatible Markdown-only ADR and RFL governance mechanisms, templates, and evidence bindings without changing those meanings.
 
 - MAJOR: incompatible interface or normative-semantic changes; migration guidance required.
 - MINOR: backward-compatible additions.
