@@ -6,7 +6,9 @@ This document defines the boundary for project-adopted optional practices in AI-
 
 ## Optional Practices
 
-Projects MAY adopt role guidance, language rules, change proposals, additional review practices, and other project-specific documentation workflows. Each adopted practice SHOULD identify its owner, lifecycle, and compatibility impact in the completed project extension.
+Projects MAY adopt role guidance, language rules, change proposals, ADRs, RFL, additional review practices, and other project-specific documentation workflows. Each adopted practice SHOULD identify its owner, lifecycle, and compatibility impact in the completed project extension.
+
+ADR and RFL are portable documentation mechanisms. Their content is project-specific: do not copy domain rules, formulas, failure modes, or production constraints from another repository without verifying them locally.
 
 - **Owner:** the human maintainer or team responsible for keeping the practice useful and current.
 - **Lifecycle:** how the practice is introduced, reviewed, changed, and retired.

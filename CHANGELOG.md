@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added Markdown-only ADR and RFL governance mechanisms, templates, lifecycle guidance, and evidence bindings to the portable `.ai` package
+
 ## [1.1.1] - 2026-07-16
 
 - Improved GitHub rendering of the AI knowledge-record and proposal templates; placeholders now use readable guidance instead of square brackets.

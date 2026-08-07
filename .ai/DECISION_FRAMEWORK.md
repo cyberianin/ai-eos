@@ -30,6 +30,12 @@ Every non-trivial decision SHOULD distinguish:
 | Alternatives | Other viable approaches considered. |
 | Preferences | Non-mandatory choices or trade-offs. |
 
+## Durable Records
+
+For a material decision, use `.ai/adr/ADR.template.md`. The record preserves context, evidence, constraints, alternatives, the selected decision, consequences, implementation references, and validation. A proposed ADR is not an approval.
+
+When a decision contains an exact mathematical definition, estimator, or explicit acceptance/rejection rule, create a linked RFL artifact using `.ai/rfl/FORMULA.template.md`. RFL is documentation-only. A code-only decision uses ADR bindings to code and tests; it does not need a made-up formula.
+
 ## Decision Defaults
 
 Prefer correctness over performance, maintainability over short-term convenience, explicitness over hidden behavior, and reversible changes over irreversible ones. Project requirements MAY override these defaults when the override is explicit and documented.

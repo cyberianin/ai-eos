@@ -50,6 +50,8 @@ Record use of optional practices that ship in the complete v1.1 package. Do not 
 | --- | --- | --- | --- | --- |
 | Role guidance (`ROLES.md`, `roles/`) | [yes/no] | [owner] | [review/change/retire] | [impact] |
 | Change proposals (`proposals/`) | [yes/no] | [owner] | [review/change/retire] | [impact] |
+| Architecture decisions (`adr/`) | [yes/no] | [owner] | [review/change/retire] | [impact] |
+| Research Formulas Layer (`rfl/`) | [yes/no] | [owner] | [review/change/retire] | [impact] |
 | Language rules (`rules/`) | [yes/no] | [owner] | [review/change/retire] | [impact] |
 | Other project practice | [yes/no] | [owner] | [review/change/retire] | [impact] |
 

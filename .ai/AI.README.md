@@ -8,6 +8,15 @@ AI-EOS is a governance and collaboration framework, not a runtime operating syst
 
 `AI.README.md` is the primary entry point for AI assistants discovering an AI-EOS `.ai/` package. Read this document first, then follow `TOOLING.md`.
 
+The package also provides two optional, Markdown-only memory layers:
+
+- `.ai/adr/` for durable engineering decisions;
+- `.ai/rfl/` for exact formulas, estimators, and decision rules.
+
+They preserve reasoning and mathematical meaning for future assistants. They do
+not create approval authority, runtime dependencies, or a requirement to invent
+a formula for ordinary code.
+
 ## Requirement Levels
 
 MUST is mandatory. SHOULD is recommended unless a justified, documented exception exists. MAY is optional. These keywords follow RFC-style interpretation.

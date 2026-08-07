@@ -9,6 +9,20 @@
 5. Verify mapped components against repository evidence.
 6. Inspect relevant source, configuration, tests, and dependencies.
 
+## Decision and Formula Records
+
+For material architectural, compatibility, security, deployment, public-contract, mathematical, algorithmic, or acceptance-rule decisions:
+
+1. Inspect `.ai/adr/README.md` and relevant existing ADRs.
+2. Create or update an ADR from `.ai/adr/ADR.template.md` before implementation when the decision is not already recorded.
+3. Separate facts, assumptions, alternatives, consequences, evidence, and validation. Human maintainers decide whether a proposed ADR is accepted.
+4. If the change has an exact formula, estimator, or explicit acceptance rule, use `.ai/rfl/FORMULA.template.md`.
+5. Link the ADR, RFL artifact, implementation, tests, and experiments where those artifacts exist.
+
+Code-only implementation details do not require an RFL artifact and MUST NOT be represented by a fabricated formula. They still require ADR implementation and test references when the underlying decision is material.
+
+RFL registries are Markdown governance memory only. This package currently requires no validator and does not make `.ai/rfl/` part of the runtime.
+
 The map is derived knowledge, not proof. Inference MUST be labeled and MUST NOT be treated as verified information.
 
 ## Language Detection and Style Guides

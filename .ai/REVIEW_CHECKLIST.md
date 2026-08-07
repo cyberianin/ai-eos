@@ -40,3 +40,6 @@ Select a review depth appropriate to the change, then check all relevant items b
 - [ ] Is documentation updated when public behavior or operation changes?
 - [ ] Does the change require a `PROJECT.MAP.md`, `AI.CHANGELOG.md`, project contract, proposal, or documentation update according to `TOOLING.md`?
 - [ ] Are assumptions, unknowns, and remaining risks stated?
+- [ ] Does a material decision have an ADR, with human acceptance status clear?
+- [ ] If exact mathematics or an acceptance rule changed, is a linked RFL artifact present with implementation, test, and evidence bindings?
+- [ ] If the change is code-only, was a fabricated formula avoided?
